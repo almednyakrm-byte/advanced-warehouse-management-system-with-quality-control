@@ -1,0 +1,39 @@
+{
+  "project_name": "نظام إدارة مخازن متقدم مع مراقبة جودة المنتجات",
+  "project_type": "warehouse_management",
+  "modules": [
+    "products",
+    "suppliers",
+    "inventory"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "product_list",
+    "supplier_list",
+    "inventory_report"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "login",
+      "register"
+    ],
+    "user": [
+      "index",
+      "login",
+      "register",
+      "product_list",
+      "supplier_list"
+    ],
+    "admin": [
+      "index",
+      "login",
+      "register",
+      "product_list",
+      "supplier_list",
+      "inventory_report"
+    ]
+  }
+}
